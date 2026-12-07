@@ -1,0 +1,21 @@
+---
+import Layout from "../layouts/Layout.astro";
+import "../styles/global.css";
+---
+
+<Layout>
+  <main class="container">
+    <header class="header">
+      <p class="eyebrow">Days Counter</p>
+      <h1 class="title">Track every moment</h1>
+    </header>
+
+    <div id="countersList" class="counters-list"></div>
+
+    <button type="button" class="add-btn" id="addCounterBtn">
+      Add another counter
+    </button>
+  </main>
+
+  <script src="../scripts/counters-app.js"></script>
+</Layout>
