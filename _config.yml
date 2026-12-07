@@ -1,0 +1,13 @@
+# GitHub Pages still uses the default Jekyll builder when the repo root is the
+# publish source. Exclude Astro/Node paths so Jekyll does not parse .astro files.
+exclude:
+  - src
+  - dist
+  - node_modules
+  - .astro
+  - astro.config.mjs
+  - vitest.config.js
+  - vercel.json
+  - package.json
+  - package-lock.json
+  - .github
