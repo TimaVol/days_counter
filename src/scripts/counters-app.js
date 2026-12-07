@@ -120,6 +120,7 @@ function setCounters(next) {
 
 function render() {
   const canRemove = counters.length > 1;
+  listEl.setAttribute("aria-busy", "false");
   listEl.innerHTML = "";
 
   for (const counter of counters) {

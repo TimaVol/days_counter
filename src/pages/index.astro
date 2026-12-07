@@ -10,7 +10,35 @@ import "../styles/global.css";
       <h1 class="title">Track every moment</h1>
     </header>
 
-    <div id="countersList" class="counters-list"></div>
+    <div id="countersList" class="counters-list" aria-busy="true">
+      <article class="counter-block" aria-hidden="true">
+        <section class="counter-card">
+          <div class="counter-card-top">
+            <input
+              type="text"
+              class="title-input"
+              placeholder="Name this counter"
+              disabled
+              tabindex="-1"
+              aria-hidden="true"
+            />
+          </div>
+          <div class="counter-display">
+            <span class="counter-number">—</span>
+            <p class="counter-label">days</p>
+          </div>
+          <p class="counter-subtitle">Pick a date to begin</p>
+        </section>
+        <section class="input-card">
+          <span class="input-label">Start date</span>
+          <div class="date-input-row">
+            <input type="date" class="date-input" disabled tabindex="-1" aria-hidden="true" />
+            <button type="button" class="today-btn" disabled tabindex="-1">Today</button>
+          </div>
+          <p class="input-hint">Saved automatically</p>
+        </section>
+      </article>
+    </div>
 
     <button type="button" class="add-btn" id="addCounterBtn">
       Add another counter

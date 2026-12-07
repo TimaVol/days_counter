@@ -366,4 +366,19 @@ body {
   .counter-number {
     transition: none;
   }
+
+  .bg-glow {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .bg-glow {
+    display: none;
+  }
+
+  .counter-card,
+  .input-card {
+    backdrop-filter: none;
+  }
 }
