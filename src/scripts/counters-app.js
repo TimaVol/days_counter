@@ -4,7 +4,7 @@ import {
   removeCounter,
   saveCounters,
   updateCounter,
-} from "./counters.js";
+} from "../lib/counters.js";
 
 const LEGACY_COOKIE = "days_counter_date";
 
@@ -99,7 +99,6 @@ let counters = loadCounters({
   getCookie,
 });
 
-// Persist migration once so cookie isn't the source of truth anymore
 saveCounters(counters, {
   setItem: (k, v) => localStorage.setItem(k, v),
 });
@@ -165,7 +164,6 @@ function render() {
     subtitleEl.textContent = subtitleFor(counter.date);
     if (counter.date) dateInput.value = counter.date;
 
-    // Persist without re-render so typing keeps focus
     titleInput.addEventListener("input", () => {
       counters = updateCounter(counters, counter.id, {
         title: titleInput.value,
